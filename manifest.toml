@@ -4,7 +4,7 @@ id = "spip"
 name = "SPIP"
 description.en = "CMS with a focus on collaborative edition and multilingualism"
 description.fr = "CMS conçu pour l'édition collaborative et le multilinguisme"
-version = "4.4.32~ynh1"
+version = "4.4.33~ynh1"
 
 maintainers = ["genma"]
 
@@ -56,8 +56,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://files.spip.net/spip/archives/spip-v4.4.32.zip"
-        sha256 = "5069232399bd5429fc95c43767f0ff18ea8790efb63ab37a9d1357f558aab919"
+        url = "https://files.spip.net/spip/archives/spip-v4.4.33.zip"
+        sha256 = "30785505780bd77e945697b71d257ed25de43f1af1256cf2ab7246c14fee17fb"
         in_subdir = false
     
     [resources.system_user]
